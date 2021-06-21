@@ -31,3 +31,35 @@
 |capacity           |integer    |not null     |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
+
+## `Job_titles`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+|id           |integer    |not null, primary key      |
+|title           |string    |not null      |
+|created_at           |datetime    |not null     |
+|updated_at           |datetime    |not null      |
+
+## `Venues`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+|id           |integer    |not null, primary key      |
+|name           |string    |not null,      |
+|address           |string    |not null      |
+|city           |string    |not null      |
+|country           |string    |not null      |
+|zipCode           |string    |not null      |
+|created_at           |datetime    |not null     |
+|updated_at           |datetime    |not null      |
+
+## `Event_titles`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+|id           |integer    |not null, primary key      |
+|job_title_id           |integer    |not null, foreign key      |
+|fair_id           |integer    |not null, foreign key      |
+|created_at           |datetime    |not null     |
+|updated_at           |datetime    |not null      |
