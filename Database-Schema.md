@@ -25,3 +25,9 @@
 |-------------|-----------|---------------------------|
 |id           |integer    |not null, primary key      |
 |host_id           |integer    |not null, foreign key     |
+|venue_id           |integer    |not null, foreign key      |
+|name           |string    |not null      |
+|date           |date    |not null      |
+|capacity           |integer    |not null     |
+|created_at           |datetime    |not null     |
+|updated_at           |datetime    |not null      |
