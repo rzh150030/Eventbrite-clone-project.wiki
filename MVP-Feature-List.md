@@ -12,6 +12,7 @@
 
 ## 3. Register for career fairs
 * Logged in users can register for fairs
+* Logged in users can unregister from fairs
 * Non-authenticated users will be directed to the login page
 
 ## 4. Search for career fairs
