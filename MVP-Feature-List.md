@@ -5,4 +5,11 @@
 * Users can't register for career fairs or create career fairs without logging in
 * Logged in users are directed to the home page and have a button displayed that will direct them to their profile page which contains events they have registered for and events they are hosting.
 
-## 2. Create events
+## 2. Create career fairs
+* Logged in users can create career fairs, input details, and select which venue they will host the fair at
+* Logged in users can edit/delete career fairs that they've made
+* All career fairs made can be seen by all users
+
+## 3. Register for career fairs
+* Logged in users can register for fairs
+* Non-authenticated users will be directed to the login page
