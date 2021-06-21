@@ -33,7 +33,8 @@
 |capacity           |integer    |not null     |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
-
+* `host_id` references `users` table
+* `venue_id` references `venues` table
 
 ## `Job_titles`
 
@@ -66,3 +67,5 @@
 |fair_id           |integer    |not null, foreign key      |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
+* `job_title_id` references `job_titles` table
+* `fair_id` references `career_fairs` table
