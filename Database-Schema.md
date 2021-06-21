@@ -14,11 +14,12 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 |id           |integer    |not null, primary key      |
-|career_fair_id           |integer    |not nul, foreign key     |
+|career_fair_id           |integer    |not null, foreign key     |
 |user_id           |integer    |not null, foreign key    |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
-* `userId` references `users` table
+* `career_fair_id` references `career_fairs` table
+* `user_id` references `users` table
 
 ## `Career_fairs`
 
