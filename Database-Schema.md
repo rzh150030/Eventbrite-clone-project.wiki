@@ -18,6 +18,7 @@
 |user_id           |integer    |not null, foreign key    |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
+* `userId` references `users` table
 
 ## `Career_fairs`
 
@@ -31,6 +32,7 @@
 |capacity           |integer    |not null     |
 |created_at           |datetime    |not null     |
 |updated_at           |datetime    |not null      |
+
 
 ## `Job_titles`
 
