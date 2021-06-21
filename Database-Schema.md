@@ -13,3 +13,15 @@
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
+|id           |integer    |not null, primary key      |
+|career_fair_id           |integer    |not nul, foreign key     |
+|user_id           |integer    |not null, foreign key    |
+|created_at           |datetime    |not null     |
+|updated_at           |datetime    |not null      |
+
+## `Career_fairs`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+|id           |integer    |not null, primary key      |
+|host_id           |integer    |not null, foreign key     |
