@@ -11,8 +11,7 @@
 * All career fairs made can be seen by all users
 
 ## 3. Register for career fairs
-* Logged in users can register for fairs
-* Logged in users can unregister from fairs
+* Logged in users can register for fairs and unregister from them
 * Non-authenticated users will be directed to the login page
 
 ## 4. Search for career fairs
