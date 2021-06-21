@@ -15,7 +15,7 @@
 * Non-authenticated users will be directed to the login page
 
 ## 4. Job titles
-# Users can see all of the career fairs that are available or filter the fairs based on job titles
+* Users can see all of the career fairs that are available or filter the fairs based on job titles
 
 ## 5. Search for career fairs
 * Users can search for fairs based on job titles or matching names
